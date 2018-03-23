@@ -1,4 +1,6 @@
-## About
+## Contents
+* [About](#about)
+## <a name=about>About</a>
 Computational Physics is a course for Scientists to learn computational skills. It is modeled after the textbooks
 
 * A First Course in Computational Physics Second Edition by Paul L. DeVries and Javier E. Hasbun published by Jones and Bartlett Learning in 2010.
